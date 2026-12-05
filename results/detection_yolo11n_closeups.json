@@ -1,0 +1,18 @@
+{
+  "model": "yolo11n_closeups",
+  "epochs": 12,
+  "train_minutes": 81.4,
+  "mAP50": 0.8530253192669478,
+  "mAP50_95": 0.5169307990892709,
+  "precision": 0.827553011863857,
+  "recall": 0.7918669338535362,
+  "pothole_mAP50": 0.8716757566902129,
+  "per_class_mAP50": {
+    "Longitudinal crack (D00)": 0.8241247465157885,
+    "Transverse crack (D10)": 0.8155674745304,
+    "Alligator crack (D20)": 0.9007332993313898,
+    "Pothole (D40)": 0.8716757566902129
+  },
+  "closeup_test_mAP50": 0.6169517549171284,
+  "params_millions": 2.61
+}

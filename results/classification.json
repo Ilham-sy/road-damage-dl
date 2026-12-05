@@ -1,0 +1,475 @@
+{
+  "n_train_crops": 3739,
+  "n_val_crops": 911,
+  "val_class_counts": {
+    "Longitudinal crack": 534,
+    "Transverse crack": 193,
+    "Alligator crack": 129,
+    "Pothole": 55
+  },
+  "best_classical": "Gradient Boosting",
+  "cnn_history": [
+    {
+      "epoch": 1,
+      "loss": 0.6993,
+      "val_acc": 0.7805,
+      "val_macro_f1": 0.7405
+    },
+    {
+      "epoch": 2,
+      "loss": 0.8125,
+      "val_acc": 0.8408,
+      "val_macro_f1": 0.799
+    },
+    {
+      "epoch": 3,
+      "loss": 0.8658,
+      "val_acc": 0.6817,
+      "val_macro_f1": 0.65
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8068,
+      "val_acc": 0.775,
+      "val_macro_f1": 0.7669
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6613,
+      "val_acc": 0.8386,
+      "val_macro_f1": 0.8124
+    },
+    {
+      "epoch": 6,
+      "loss": 0.4969,
+      "val_acc": 0.8782,
+      "val_macro_f1": 0.8494
+    },
+    {
+      "epoch": 7,
+      "loss": 0.7447,
+      "val_acc": 0.7947,
+      "val_macro_f1": 0.7567
+    },
+    {
+      "epoch": 8,
+      "loss": 0.6508,
+      "val_acc": 0.5554,
+      "val_macro_f1": 0.5823
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5229,
+      "val_acc": 0.8727,
+      "val_macro_f1": 0.8368
+    },
+    {
+      "epoch": 10,
+      "loss": 0.3651,
+      "val_acc": 0.8869,
+      "val_macro_f1": 0.8347
+    },
+    {
+      "epoch": 11,
+      "loss": 0.5894,
+      "val_acc": 0.8782,
+      "val_macro_f1": 0.8639
+    },
+    {
+      "epoch": 12,
+      "loss": 0.8055,
+      "val_acc": 0.8782,
+      "val_macro_f1": 0.8492
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5824,
+      "val_acc": 0.876,
+      "val_macro_f1": 0.8629
+    },
+    {
+      "epoch": 14,
+      "loss": 0.6072,
+      "val_acc": 0.8068,
+      "val_macro_f1": 0.8114
+    },
+    {
+      "epoch": 15,
+      "loss": 0.7947,
+      "val_acc": 0.8738,
+      "val_macro_f1": 0.8571
+    },
+    {
+      "epoch": 16,
+      "loss": 0.6827,
+      "val_acc": 0.8617,
+      "val_macro_f1": 0.8544
+    },
+    {
+      "epoch": 17,
+      "loss": 0.4867,
+      "val_acc": 0.8584,
+      "val_macro_f1": 0.8357
+    },
+    {
+      "epoch": 18,
+      "loss": 0.4918,
+      "val_acc": 0.9144,
+      "val_macro_f1": 0.898
+    },
+    {
+      "epoch": 19,
+      "loss": 0.5009,
+      "val_acc": 0.8924,
+      "val_macro_f1": 0.8717
+    },
+    {
+      "epoch": 20,
+      "loss": 0.4594,
+      "val_acc": 0.9166,
+      "val_macro_f1": 0.8975
+    },
+    {
+      "epoch": 21,
+      "loss": 0.464,
+      "val_acc": 0.9265,
+      "val_macro_f1": 0.9137
+    },
+    {
+      "epoch": 22,
+      "loss": 0.5006,
+      "val_acc": 0.9232,
+      "val_macro_f1": 0.9104
+    },
+    {
+      "epoch": 23,
+      "loss": 0.5399,
+      "val_acc": 0.9297,
+      "val_macro_f1": 0.9084
+    },
+    {
+      "epoch": 24,
+      "loss": 0.445,
+      "val_acc": 0.9243,
+      "val_macro_f1": 0.9185
+    },
+    {
+      "epoch": 25,
+      "loss": 0.314,
+      "val_acc": 0.9232,
+      "val_macro_f1": 0.9157
+    },
+    {
+      "epoch": 26,
+      "loss": 1.0582,
+      "val_acc": 0.9341,
+      "val_macro_f1": 0.9228
+    },
+    {
+      "epoch": 27,
+      "loss": 0.5951,
+      "val_acc": 0.9374,
+      "val_macro_f1": 0.9309
+    },
+    {
+      "epoch": 28,
+      "loss": 0.4616,
+      "val_acc": 0.9407,
+      "val_macro_f1": 0.9312
+    },
+    {
+      "epoch": 29,
+      "loss": 0.5247,
+      "val_acc": 0.9418,
+      "val_macro_f1": 0.9344
+    },
+    {
+      "epoch": 30,
+      "loss": 0.5361,
+      "val_acc": 0.9374,
+      "val_macro_f1": 0.9268
+    }
+  ],
+  "results": [
+    {
+      "model": "Transfer learning (YOLO11n-cls)",
+      "family": "Deep learning",
+      "accuracy": 0.9649,
+      "macro_f1": 0.9599,
+      "weighted_f1": 0.9646,
+      "per_class_f1": {
+        "Longitudinal crack": 0.973,
+        "Transverse crack": 0.9594,
+        "Alligator crack": 0.9344,
+        "Pothole": 0.973
+      },
+      "train_seconds": 292.4,
+      "confusion": [
+        [
+          522,
+          9,
+          1,
+          2
+        ],
+        [
+          4,
+          189,
+          0,
+          0
+        ],
+        [
+          12,
+          3,
+          114,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          54
+        ]
+      ]
+    },
+    {
+      "model": "Gradient Boosting",
+      "family": "Classical ML (HOG features)",
+      "accuracy": 0.9495,
+      "macro_f1": 0.9377,
+      "weighted_f1": 0.9492,
+      "per_class_f1": {
+        "Longitudinal crack": 0.9619,
+        "Transverse crack": 0.9541,
+        "Alligator crack": 0.8924,
+        "Pothole": 0.9423
+      },
+      "train_seconds": 134.1,
+      "confusion": [
+        [
+          517,
+          8,
+          9,
+          0
+        ],
+        [
+          5,
+          187,
+          1,
+          0
+        ],
+        [
+          14,
+          3,
+          112,
+          0
+        ],
+        [
+          5,
+          1,
+          0,
+          49
+        ]
+      ]
+    },
+    {
+      "model": "CNN from scratch",
+      "family": "Deep learning",
+      "accuracy": 0.9418,
+      "macro_f1": 0.9344,
+      "weighted_f1": 0.9428,
+      "per_class_f1": {
+        "Longitudinal crack": 0.9558,
+        "Transverse crack": 0.9541,
+        "Alligator crack": 0.8633,
+        "Pothole": 0.9643
+      },
+      "train_seconds": 566.8,
+      "confusion": [
+        [
+          497,
+          9,
+          26,
+          2
+        ],
+        [
+          3,
+          187,
+          3,
+          0
+        ],
+        [
+          5,
+          3,
+          120,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          54
+        ]
+      ]
+    },
+    {
+      "model": "SVM (RBF)",
+      "family": "Classical ML (HOG features)",
+      "accuracy": 0.9319,
+      "macro_f1": 0.9118,
+      "weighted_f1": 0.9305,
+      "per_class_f1": {
+        "Longitudinal crack": 0.9502,
+        "Transverse crack": 0.9471,
+        "Alligator crack": 0.827,
+        "Pothole": 0.9231
+      },
+      "train_seconds": 4.0,
+      "confusion": [
+        [
+          515,
+          10,
+          8,
+          1
+        ],
+        [
+          4,
+          188,
+          1,
+          0
+        ],
+        [
+          25,
+          6,
+          98,
+          0
+        ],
+        [
+          6,
+          0,
+          1,
+          48
+        ]
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "family": "Classical ML (HOG features)",
+      "accuracy": 0.8957,
+      "macro_f1": 0.8671,
+      "weighted_f1": 0.8968,
+      "per_class_f1": {
+        "Longitudinal crack": 0.9248,
+        "Transverse crack": 0.9184,
+        "Alligator crack": 0.763,
+        "Pothole": 0.8624
+      },
+      "train_seconds": 1.5,
+      "confusion": [
+        [
+          486,
+          13,
+          30,
+          5
+        ],
+        [
+          5,
+          180,
+          8,
+          0
+        ],
+        [
+          18,
+          6,
+          103,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          47
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "family": "Classical ML (HOG features)",
+      "accuracy": 0.9023,
+      "macro_f1": 0.8381,
+      "weighted_f1": 0.8964,
+      "per_class_f1": {
+        "Longitudinal crack": 0.926,
+        "Transverse crack": 0.9415,
+        "Alligator crack": 0.7946,
+        "Pothole": 0.6905
+      },
+      "train_seconds": 10.4,
+      "confusion": [
+        [
+          519,
+          9,
+          6,
+          0
+        ],
+        [
+          8,
+          185,
+          0,
+          0
+        ],
+        [
+          34,
+          6,
+          89,
+          0
+        ],
+        [
+          26,
+          0,
+          0,
+          29
+        ]
+      ]
+    },
+    {
+      "model": "K-Nearest Neighbours",
+      "family": "Classical ML (HOG features)",
+      "accuracy": 0.8902,
+      "macro_f1": 0.8209,
+      "weighted_f1": 0.8854,
+      "per_class_f1": {
+        "Longitudinal crack": 0.9218,
+        "Transverse crack": 0.9215,
+        "Alligator crack": 0.7737,
+        "Pothole": 0.6667
+      },
+      "train_seconds": 0.0,
+      "confusion": [
+        [
+          507,
+          12,
+          14,
+          1
+        ],
+        [
+          9,
+          182,
+          2,
+          0
+        ],
+        [
+          27,
+          8,
+          94,
+          0
+        ],
+        [
+          23,
+          0,
+          4,
+          28
+        ]
+      ]
+    }
+  ]
+}

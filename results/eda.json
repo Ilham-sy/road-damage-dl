@@ -1,0 +1,47 @@
+{
+  "n_images": 1977,
+  "n_train_images": 1581,
+  "n_val_images": 396,
+  "n_boxes": 4650,
+  "images_without_damage": 43,
+  "mean_boxes_per_image": 2.35,
+  "max_boxes_per_image": 14,
+  "class_counts": {
+    "Longitudinal crack": 2678,
+    "Transverse crack": 1096,
+    "Alligator crack": 641,
+    "Pothole": 235
+  },
+  "class_counts_by_split": {
+    "Alligator crack": {
+      "train": 512,
+      "val": 129
+    },
+    "Longitudinal crack": {
+      "train": 2144,
+      "val": 534
+    },
+    "Pothole": {
+      "train": 180,
+      "val": 55
+    },
+    "Transverse crack": {
+      "train": 903,
+      "val": 193
+    }
+  },
+  "median_box_area_pct": {
+    "Alligator crack": 17.19,
+    "Longitudinal crack": 4.41,
+    "Pothole": 0.21,
+    "Transverse crack": 2.69
+  },
+  "median_aspect": {
+    "Alligator crack": 1.36,
+    "Longitudinal crack": 0.34,
+    "Pothole": 0.74,
+    "Transverse crack": 6.0
+  },
+  "imbalance_ratio": 11.4,
+  "image_size": "512 x 512 px"
+}

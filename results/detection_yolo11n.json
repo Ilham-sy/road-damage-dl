@@ -1,0 +1,18 @@
+{
+  "model": "yolo11n",
+  "epochs": 20,
+  "train_minutes": 78.7,
+  "precision": 0.8283861283693139,
+  "recall": 0.8007214967611713,
+  "mAP50": 0.8691117291274364,
+  "mAP50_95": 0.5173181763872263,
+  "per_class_mAP50": {
+    "Longitudinal crack (D00)": 0.8172196089140535,
+    "Transverse crack (D10)": 0.8186898248363857,
+    "Alligator crack (D20)": 0.9036536135048948,
+    "Pothole (D40)": 0.9368838692544114
+  },
+  "inference_ms_per_image": 30.750507676769974,
+  "params_millions": 2.61,
+  "note": "Training was interrupted after epoch 5 and resumed from the saved checkpoint (same schedule)."
+}

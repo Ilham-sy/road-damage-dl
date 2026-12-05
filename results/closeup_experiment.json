@@ -1,0 +1,55 @@
+{
+  "description": "YOLO11n fine-tuned on RDD2022 + 994 close-up pothole photos (Gala et al., 2020)",
+  "epochs": 12,
+  "train_minutes": 81.4,
+  "before": {
+    "rdd_test": {
+      "mAP50": 0.8691117291274364,
+      "mAP50_95": 0.5173181763872263,
+      "precision": 0.8283861283693139,
+      "recall": 0.8007214967611713,
+      "pothole_mAP50": 0.9368838692544114,
+      "per_class_mAP50": {
+        "Longitudinal crack (D00)": 0.8172196089140535,
+        "Transverse crack (D10)": 0.8186898248363857,
+        "Alligator crack (D20)": 0.9036536135048948,
+        "Pothole (D40)": 0.9368838692544114
+      }
+    },
+    "closeup_test": {
+      "mAP50": 0.010628327396955125,
+      "mAP50_95": 0.002917962213697043,
+      "precision": 0.03311649911295092,
+      "recall": 0.06422018348623854,
+      "pothole_mAP50": 0.010628327396955125,
+      "per_class_mAP50": {
+        "Pothole (D40)": 0.010628327396955125
+      }
+    }
+  },
+  "after": {
+    "rdd_test": {
+      "mAP50": 0.8530253192669478,
+      "mAP50_95": 0.5169307990892709,
+      "precision": 0.827553011863857,
+      "recall": 0.7918669338535362,
+      "pothole_mAP50": 0.8716757566902129,
+      "per_class_mAP50": {
+        "Longitudinal crack (D00)": 0.8241247465157885,
+        "Transverse crack (D10)": 0.8155674745304,
+        "Alligator crack (D20)": 0.9007332993313898,
+        "Pothole (D40)": 0.8716757566902129
+      }
+    },
+    "closeup_test": {
+      "mAP50": 0.6169517549171284,
+      "mAP50_95": 0.2916170294026329,
+      "precision": 0.6919560638063854,
+      "recall": 0.5203565349732475,
+      "pothole_mAP50": 0.6169517549171284,
+      "per_class_mAP50": {
+        "Pothole (D40)": 0.6169517549171284
+      }
+    }
+  }
+}
